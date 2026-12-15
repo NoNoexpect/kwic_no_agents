@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+/file.txt
+/socket.txt
